@@ -1,0 +1,393 @@
+[
+  {
+    "name": "Imbarcadero",
+    "address": "Lungolario Cesare Battisti 3, 23900 Lecco",
+    "comune": "Lecco",
+    "lat": 45.8549,
+    "lng": 9.3867,
+    "proposal": "Caffetteria, bistrot, aperitivi",
+    "position": "Lungolago, terrazza esterna",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 345 7599104",
+    "tags": {
+      "cibo": [
+        "panini",
+        "ristorante"
+      ],
+      "drink": [
+        "cocktail bar",
+        "caffè",
+        "wine bar"
+      ],
+      "location": [
+        "lungolago",
+        "terrazza",
+        "tavoli all'aperto"
+      ],
+      "servizi": [
+        "eventi/serate"
+      ]
+    },
+    "hours": "Orari stagionali; vedi sito/social",
+    "best_link": "https://www.imbarcadero.eu/",
+    "image": "https://media-cdn.tripadvisor.com/media/photo-s/05/7c/80/71/vista-dalla-terrazza.jpg",
+    "notes": ""
+  },
+  {
+    "name": "Soqquadro Pescarenico",
+    "address": "Piazza Era 7, 23900 Lecco",
+    "comune": "Lecco (Pescarenico)",
+    "lat": 45.8489,
+    "lng": 9.3843,
+    "proposal": "Ristorante pizzeria, aperitivi",
+    "position": "Piazza storica affaccio Adda, ampio dehor",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 0341 284893",
+    "tags": {
+      "cibo": [
+        "pizza",
+        "ristorante"
+      ],
+      "drink": [
+        "cocktail bar",
+        "caffè",
+        "wine bar"
+      ],
+      "location": [
+        "fiume",
+        "tavoli all'aperto"
+      ],
+      "servizi": [
+        "eventi/serate"
+      ]
+    },
+    "hours": "Tutti i giorni 11:30–15:00, 18:30–00:00",
+    "best_link": "https://grupposoqquadro.com/soqquadropescarenico/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Il Barcaiolo",
+    "address": "Piazza Era 2, 23900 Lecco",
+    "comune": "Lecco (Pescarenico)",
+    "lat": 45.84885,
+    "lng": 9.38435,
+    "proposal": "Ristorante pizzeria, bar",
+    "position": "Piazza sul fiume Adda, esterno",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 379 1516166",
+    "tags": {
+      "cibo": [
+        "pizza",
+        "ristorante"
+      ],
+      "drink": [
+        "caffè",
+        "wine bar"
+      ],
+      "location": [
+        "fiume",
+        "tavoli all'aperto"
+      ],
+      "servizi": []
+    },
+    "hours": "Lun, Mer, Gio, Ven 10:00–15:00 & 18:00–22:00 · Mar 10:00–15:00 · Sab–Dom 08:00–22:00",
+    "best_link": "https://www.ilbarcaiololecco.com/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "THE CUP • Cocktail bar",
+    "address": "Via Carlo Cattaneo 5, 23900 Lecco",
+    "comune": "Lecco (Centro)",
+    "lat": 45.8537,
+    "lng": 9.3908,
+    "proposal": "Cocktail bar, aperitivi",
+    "position": "Centro città, tavoli esterni",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "",
+    "tags": {
+      "cibo": [
+        "panini"
+      ],
+      "drink": [
+        "cocktail bar",
+        "caffè"
+      ],
+      "location": [
+        "tavoli all'aperto",
+        "centro"
+      ],
+      "servizi": []
+    },
+    "hours": "Lun 17:00–00:00 · Mar–Sab 10:00–15:00 & 17:00–00:00",
+    "best_link": "https://www.instagram.com/thecuplecco/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Monkey Drinks & Coffee",
+    "address": "Via Antonio Ghislanzoni 4/A, 23900 Lecco",
+    "comune": "Lecco",
+    "lat": 45.8558,
+    "lng": 9.3966,
+    "proposal": "Caffetteria, aperitivi",
+    "position": "Zona stazione, tavoli esterni",
+    "price_band": "€",
+    "price_level": 1,
+    "contacts": "Tel. +39 351 6973807",
+    "tags": {
+      "cibo": [
+        "panini",
+        "gelateria"
+      ],
+      "drink": [
+        "caffè",
+        "cocktail bar"
+      ],
+      "location": [
+        "tavoli all'aperto",
+        "centro"
+      ],
+      "servizi": []
+    },
+    "hours": "Lun–Ven 07:30–21:00 · Sab 07:30–12:00 · Dom chiuso",
+    "best_link": "https://www.facebook.com/monkeylecco/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Parè 67",
+    "address": "Frazione Parè 67, 23868 Valmadrera",
+    "comune": "Valmadrera",
+    "lat": 45.8432,
+    "lng": 9.349,
+    "proposal": "Lounge bar, cucina",
+    "position": "Lido/porto di Parè, vista lago",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "",
+    "tags": {
+      "cibo": [
+        "piadine",
+        "pizza",
+        "ristorante"
+      ],
+      "drink": [
+        "cocktail bar",
+        "birreria",
+        "caffè"
+      ],
+      "location": [
+        "lido/spiaggia",
+        "lungolago",
+        "tavoli all'aperto",
+        "terrazza"
+      ],
+      "servizi": [
+        "eventi/serate"
+      ]
+    },
+    "hours": "Indicativi: Mer–Gio 07:00–24:00 · Ven–Sab 07:00–01:00 · Dom 07:00–24:00",
+    "best_link": "https://www.instagram.com/pare67_/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Molo — Lido di Vercurago",
+    "address": "Via Moggio 18, 23808 Vercurago",
+    "comune": "Vercurago",
+    "lat": 45.8047,
+    "lng": 9.4346,
+    "proposal": "Bar ristorante, pizzeria",
+    "position": "Lido, giardino fronte lago",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 393 2323123",
+    "tags": {
+      "cibo": [
+        "pizza",
+        "ristorante"
+      ],
+      "drink": [
+        "birreria",
+        "cocktail bar",
+        "caffè"
+      ],
+      "location": [
+        "lido/spiaggia",
+        "lungolago",
+        "giardino",
+        "tavoli all'aperto"
+      ],
+      "servizi": [
+        "eventi/serate",
+        "campo sportivo"
+      ]
+    },
+    "hours": "Tutti i giorni 08:00–24:00 (stagionali, verificare)",
+    "best_link": "https://www.facebook.com/mololido/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Garage Pub",
+    "address": "Corso Bergamo 53, 23900 Lecco (Maggianico)",
+    "comune": "Lecco (Maggianico)",
+    "lat": 45.8407,
+    "lng": 9.4115,
+    "proposal": "Hamburgeria, birreria artigianale",
+    "position": "Dehor esterno",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 327 4703681",
+    "tags": {
+      "cibo": [
+        "hamburger",
+        "ristorante"
+      ],
+      "drink": [
+        "birreria",
+        "cocktail bar",
+        "wine bar"
+      ],
+      "location": [
+        "tavoli all'aperto"
+      ],
+      "servizi": []
+    },
+    "hours": "Lun–Ven 18:30–23:30 · Sab–Dom 12:00–14:30 & 18:30–23:30",
+    "best_link": "https://garagepub.it/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Osteria Olga",
+    "address": "Via Poncione 7, 23900 Lecco (Maggianico)",
+    "comune": "Lecco (Maggianico)",
+    "lat": 45.8385,
+    "lng": 9.407,
+    "proposal": "Ristorante con giardino",
+    "position": "Giardino esterno",
+    "price_band": "€€€",
+    "price_level": 3,
+    "contacts": "Tel. +39 0341 422030",
+    "tags": {
+      "cibo": [
+        "ristorante"
+      ],
+      "drink": [
+        "wine bar",
+        "caffè"
+      ],
+      "location": [
+        "giardino",
+        "tavoli all'aperto"
+      ],
+      "servizi": []
+    },
+    "hours": "Chiuso: Dom e Lun pranzo; vedi sito per dettagli",
+    "best_link": "https://www.osteriaolga.it/",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Bar Open Food&Drink",
+    "address": "Via Navetto 2, 23900 Lecco (Chiuso)",
+    "comune": "Lecco (Chiuso)",
+    "lat": 45.8235,
+    "lng": 9.4167,
+    "proposal": "Bar, caffetteria",
+    "position": "Quartiere Chiuso, tavoli esterni",
+    "price_band": "€",
+    "price_level": 1,
+    "contacts": "Tel. +39 331 8203310 (anche WhatsApp)",
+    "tags": {
+      "cibo": [
+        "panini"
+      ],
+      "drink": [
+        "caffè",
+        "birreria"
+      ],
+      "location": [
+        "tavoli all'aperto",
+        "centro"
+      ],
+      "servizi": []
+    },
+    "hours": "—",
+    "best_link": "https://www.paginegialle.it/lecco-lc/ristoranti/bar-open-foodanddrink",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Caffè Commercio",
+    "address": "Piazza XX Settembre 8, 23900 Lecco",
+    "comune": "Lecco (Centro)",
+    "lat": 45.8534,
+    "lng": 9.3896,
+    "proposal": "Wine bar, caffetteria",
+    "position": "Piazza centrale, ampio esterno",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 0341 286155",
+    "tags": {
+      "cibo": [
+        "panini",
+        "gelateria"
+      ],
+      "drink": [
+        "wine bar",
+        "caffè",
+        "cocktail bar"
+      ],
+      "location": [
+        "centro",
+        "tavoli all'aperto"
+      ],
+      "servizi": []
+    },
+    "hours": "Indicativi: 06:00–02:00 (verificare)",
+    "best_link": "https://www.paginegialle.it/lecco-lc/ristoranti/caffe-commercio_10050270",
+    "image": "",
+    "notes": ""
+  },
+  {
+    "name": "Bar Il Caffè",
+    "address": "Piazza Mario Cermenati 19, 23900 Lecco",
+    "comune": "Lecco (Centro)",
+    "lat": 45.85375,
+    "lng": 9.38825,
+    "proposal": "Bar, aperitivi",
+    "position": "Affaccio su Piazza Cermenati, esterno",
+    "price_band": "€€",
+    "price_level": 2,
+    "contacts": "Tel. +39 0341 369184",
+    "tags": {
+      "cibo": [
+        "panini",
+        "gelateria"
+      ],
+      "drink": [
+        "caffè",
+        "cocktail bar",
+        "wine bar"
+      ],
+      "location": [
+        "centro",
+        "tavoli all'aperto",
+        "lungolago"
+      ],
+      "servizi": []
+    },
+    "hours": "—",
+    "best_link": "https://www.facebook.com/ilcaffelecco/",
+    "image": "",
+    "notes": ""
+  }
+]

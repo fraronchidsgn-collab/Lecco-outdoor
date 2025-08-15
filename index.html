@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lecco Outdoor — Mappa Locali all’Aperto</title>
+  <meta name="description" content="Mappa interattiva dei locali all’aperto a Lecco, Valmadrera, Maggianico, Chiuso, Vercurago. Filtri stile Booking, pop-up con foto, orari, contatti.">
+  <meta property="og:title" content="Lecco Outdoor — Mappa Locali all’Aperto">
+  <meta property="og:description" content="Filtra per Comune, Cibo, Drink, Location, Servizi, Prezzo. Condividila su WhatsApp.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/placeholder/placeholder/main/screenshot.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f1115" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main id="map"></main>
+
+  <button id="openFilters" class="fab">Filtri</button>
+  <button id="fitButton" class="fab secondary" title="Inquadra tutti">Inquadra</button>
+  <button id="shareBtn" class="fab tertiary" title="Condividi">Condividi</button>
+
+  <section id="filtersOverlay" aria-hidden="true">
+    <div class="panel">
+      <header>
+        <h2>Filtri</h2>
+        <button id="closeFilters" class="icon">✕</button>
+      </header>
+      <div class="sections">
+        <div class="section"><h3>Comune</h3><div class="chips" id="f_comune"></div></div>
+        <div class="section"><h3>Cibo</h3><div class="chips" id="f_cibo"></div></div>
+        <div class="section"><h3>Drink</h3><div class="chips" id="f_drink"></div></div>
+        <div class="section"><h3>Location</h3><div class="chips" id="f_location"></div></div>
+        <div class="section"><h3>Servizi</h3><div class="chips" id="f_servizi"></div></div>
+        <div class="section"><h3>Fascia prezzo</h3>
+          <div class="chips" id="f_prezzo">
+            <button class="chip" data-price="1">€</button>
+            <button class="chip" data-price="2">€€</button>
+            <button class="chip" data-price="3">€€€</button>
+          </div>
+        </div>
+      </div>
+      <footer>
+        <button id="clearFilters" class="ghost">Pulisci</button>
+        <button id="applyFilters" class="primary">Mostra risultati</button>
+      </footer>
+      <button id="collapseFilters" class="collapse">▼</button>
+    </div>
+  </section>
+
+  <section id="venueModal" aria-hidden="true">
+    <div class="sheet">
+      <header>
+        <h3 id="v_name"></h3>
+        <button id="closeVenue" class="icon">✕</button>
+      </header>
+      <p id="v_address" class="address"></p>
+      <div class="imageWrap"><img id="v_image" alt="Foto locale"/></div>
+      <div id="v_tags" class="chips all"></div>
+      <div class="details">
+        <div><strong>Prezzo:</strong> <span id="v_price"></span></div>
+        <div><strong>Orari:</strong> <span id="v_hours"></span></div>
+        <div><strong>Contatti:</strong> <span id="v_contacts"></span></div>
+      </div>
+      <div class="actions">
+        <a id="v_call" class="btn">Chiama</a>
+        <a id="v_link" class="btn primary" target="_blank" rel="noopener">Apri pagina</a>
+      </div>
+    </div>
+  </section>
+
+  <script>const DATA_URL = "./data/locali.json";</script>
+  <script src="./app.js"></script>
+</body>
+</html>
